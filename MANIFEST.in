@@ -1,5 +1,5 @@
 include LICENSE README.md pyproject.toml
 recursive-include src *.py
 recursive-include tests *.py
-recursive-include examples *.md *.json *.svg
+recursive-include examples *.md *.json
 recursive-include scripts *.py *.sh
