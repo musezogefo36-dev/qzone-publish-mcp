@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "qzone": {
+      "command": "qzone-mcp",
+      "args": ["serve"],
+      "env": {
+        "QZONE_CONTENT_ROOT": "/absolute/path/to/examples/content"
+      }
+    }
+  }
+}
